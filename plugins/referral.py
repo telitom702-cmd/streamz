@@ -117,7 +117,7 @@ async def _apply(client, action, message):
             tid, name = int(text), ""
         if action == "add":
             await rc.list_user(tid, name)
-            await rc.notify(client, tid, "আপনাকে রেফার তালিকায় যোগ করা হয়েছে। আপনার রেফার লিংকের জন্য /myrefer দিন।")
+            await rc.notify(client, tid, "কাংখিত ফাইল পেতে রেফার করুন এবং প্রিমিয়াম হয়ে যান। আপনার রেফার লিংকের জন্য /myrefer দিন।")
             return f"✅ ইউজার {tid} যোগ হয়েছে।"
         if await rc.unlist_user(tid):
             return f"✅ ইউজার {tid} বাদ দেওয়া হয়েছে।"
