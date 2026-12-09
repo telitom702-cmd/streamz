@@ -110,6 +110,8 @@ Join My <a href='https://telegram.me/vj_bots'>Update Channel</a> For More Update
 • /listnotices — Show all saved notices
 • /delnotice — Delete a saved notice
 • /cancel — Cancel the ongoing notice action
+• /referral - Open the referral admin menu
+• /myrefer - Show your referral link and total referrals
 ```
 ## Variables
 
