@@ -171,7 +171,7 @@ if 'DYNO' in environ:
     ON_HEROKU = True
 else:
     ON_HEROKU = False
-URL = environ.get("URL", "https://your-app-name.up.railway.app")
+URL = environ.get("URL", "https:/your-app-name.up.railway.app")
 
 
 # Rename Info : If True Then Bot Rename File Else Not
